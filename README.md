@@ -141,9 +141,9 @@ Using **Pandas and Matplotlib**, we:
 
 ## 🙋‍♀️ About Me
 
-**Snehal Nalawade**  
-💼 Aspiring Data Analyst | Passionate about BI and storytelling  
-📧 snehalrnalawade2003@gmail.com 
+**Roshini Shaik**  
+💼 Aspiring Data Analyst | Passionate about BI 
+📧 roshinishaik777@gmail.com 
 📍 India  
 
 
